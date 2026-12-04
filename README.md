@@ -15,7 +15,7 @@ M. T. White</p>
 </p>
 <details open> 
   <summary><h2>About the book</summary>
-<a href="https://www.packtpub.com/en-us/product/picking-the-pico-first-edition/9781806380039">
+<a href="https://www.packtpub.com/en-us/product/picking-the-pico-first-edition-9781806380039">
 <img src="https://content.packt.com/B34700/cover_image_small.jpg" alt="Picking the Pico, First Edition" height="256px" align="right">
 </a>
 
