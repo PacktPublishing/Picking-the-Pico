@@ -1,6 +1,6 @@
 <h1 align="center">
 Picking the Pico, First Edition</h1>
-<p align="center">This is the code repository for <a href ="https://www.packtpub.com/en-us/product/picking-the-pico-first-edition/9781806380039"> Picking the Pico, First Edition</a>, published by Packt.
+<p align="center">This is the code repository for <a href ="https://www.packtpub.com/en-us/product/picking-the-pico-first-edition-9781806380039"> Picking the Pico, First Edition</a>, published by Packt.
 </p>
 
 <h2 align="center">
@@ -10,12 +10,6 @@ A practical guide to Python, MicroPython, and hardware hacking with the Raspberr
 M. T. White</p>
 
 <p align="center">
-   <a href="" alt="Discord" title="Learn more on the Discord server"><img width="32px" src="https://cliply.co/wp-content/uploads/2021/08/372108630_DISCORD_LOGO_400.gif"/></a>
-  &#8287;&#8287;&#8287;&#8287;&#8287;
-  <a href="https://packt.link/free-ebook/9781806380039"><img width="32px" alt="Free PDF" title="Free PDF" src="https://cdn-icons-png.flaticon.com/512/4726/4726010.png"/></a>
- &#8287;&#8287;&#8287;&#8287;&#8287;
-  <a href="https://packt.link/gbp/9781806380039"><img width="32px" alt="Graphic Bundle" title="Graphic Bundle" src="https://cdn-icons-png.flaticon.com/512/2659/2659360.png"/></a>
-  &#8287;&#8287;&#8287;&#8287;&#8287;
    <a href="https://www.amazon.com/Picking-Pico-practical-MicroPython-Raspberry/dp/180638003X?crid=19EIZPGNI19AA&dib=eyJ2IjoiMSJ9.Bv1Q4GW0Jquz98TpSqnjBw.GKjZD77i129PtddsNtKL5MIVEUg-0xbKWD3gJ2kt0qg&dib_tag=se&keywords=9781806380039&qid=1796358484&sprefix=9781806380039%2Caps%2C413&sr=8-1"><img width="32px" alt="Amazon" title="Get your copy" src="https://cdn-icons-png.flaticon.com/512/15466/15466027.png"/></a>
   &#8287;&#8287;&#8287;&#8287;&#8287;
 </p>
@@ -82,17 +76,20 @@ By the end of the book, you will be confident writing Python for embedded system
 </details>
 
 
-<details open> 
-  <summary><h2>Requirements for this book</summary>
-To be filled
-  </details>
+<details open>
+  <summary><h2>Requirements for this book</h2></summary>
+
+  - A basic understanding of electronics
+  - Basic computer skills
+
+</details>
     
 
 
 <details> 
-  <summary><h2>Get to know Authors</h2></summary>
+  <summary><h2>Get to know the Author</h2></summary>
 
-_M. T. White_ M.T. White has been programming since the age of 12. His fascination with robotics flourished when he was a child, programming microcontrollers such as Arduinos. M.T. currently holds an undergraduate degree in mathematics, an M.S. in software engineering, an M.S. in cybersecurity and information science, and an MBA in IT Management. M.T. is currently working as a DevOps engineer and serves as an adjunct CIS instructor at ECPI University, where he teaches Python, C, and a range of other courses. His background mostly stems from the automation industry, where he programmed PLCs and HMIs for many different types of applications. M.T. has programmed many different brands of PLCs over the years and has developed HMIs using many different tools. Other technologies M.T. is fluent in are Linux, C#, Java, and Python. Be sure to check out his channel, AlchemicalComputing, on YouTube.
+M.T. White has been programming since the age of 12. His fascination with robotics flourished when he was a child, programming microcontrollers such as Arduinos. M.T. currently holds an undergraduate degree in mathematics, an M.S. in software engineering, an M.S. in cybersecurity and information science, and an MBA in IT Management. M.T. is currently working as a DevOps engineer and serves as an adjunct CIS instructor at ECPI University, where he teaches Python, C, and a range of other courses. His background mostly stems from the automation industry, where he programmed PLCs and HMIs for many different types of applications. M.T. has programmed many different brands of PLCs over the years and has developed HMIs using many different tools. Other technologies M.T. is fluent in are Linux, C#, Java, and Python. Be sure to check out his channel, AlchemicalComputing, on YouTube.
 
 
 
@@ -101,9 +98,9 @@ _M. T. White_ M.T. White has been programming since the age of 12. His fascinati
   <summary><h2>Other Related Books</h2></summary>
 <ul>
 
-  <li><a href="https://www.packtpub.com/en-us/product/learn-robotics-programming-third-edition/9781803246987">Learn Robotics Programming, Third Edition</a></li>
+  <li><a href="https://www.packtpub.com/en-us/product/learn-robotics-programming-third-edition-9781803246987">Learn Robotics Programming, Third Edition</a></li>
 
-  <li><a href="https://www.packtpub.com/en-us/product/embedded-linux-essentials-handbook-first-edition/9781835469309">Embedded Linux Essentials Handbook, First Edition</a></li>
+  <li><a href="https://www.packtpub.com/en-us/product/embedded-linux-essentials-handbook-first-edition-9781835469309">Embedded Linux Essentials Handbook, First Edition</a></li>
  
 </ul>
 
